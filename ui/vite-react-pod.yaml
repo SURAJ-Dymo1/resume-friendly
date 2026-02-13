@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: vite-react-pod
+  labels:
+    app: vite-react
+spec:
+  containers:
+  - name: react-container
+    image: my-vite-react-app:latest
+    imagePullPolicy: Never  # Use local image in Minikube’s daemon
+    ports:
+    - containerPort: 80
